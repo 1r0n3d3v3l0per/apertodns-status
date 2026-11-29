@@ -5,11 +5,11 @@
     "icon": "https://developingweb.com/apple-touch-icon.png",
     "slug": "aperto-dns-website",
     "status": "down",
-    "uptime": "99.51%",
+    "uptime": "99.23%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "80.77%",
-    "uptimeMonth": "95.58%",
-    "uptimeYear": "99.51%",
+    "uptimeWeek": "67.00%",
+    "uptimeMonth": "92.41%",
+    "uptimeYear": "99.23%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
@@ -17,7 +17,8 @@
     "timeYear": 0,
     "dailyMinutesDown": {
       "2026-08-28": 539,
-      "2026-11-28": 348,
+      "2026-11-29": 297,
+      "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 150
     }
@@ -28,11 +29,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.apertodns.com.ico",
     "slug": "aperto-dns-api",
     "status": "down",
-    "uptime": "99.51%",
+    "uptime": "99.23%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "80.78%",
-    "uptimeMonth": "95.58%",
-    "uptimeYear": "99.51%",
+    "uptimeWeek": "67.00%",
+    "uptimeMonth": "92.41%",
+    "uptimeYear": "99.23%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
@@ -40,7 +41,8 @@
     "timeYear": 0,
     "dailyMinutesDown": {
       "2026-08-28": 539,
-      "2026-11-28": 348,
+      "2026-11-29": 297,
+      "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 150
     }
@@ -51,11 +53,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.apertodns.com.ico",
     "slug": "aperto-dns-dashboard",
     "status": "down",
-    "uptime": "99.51%",
+    "uptime": "99.23%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "80.78%",
-    "uptimeMonth": "95.58%",
-    "uptimeYear": "99.51%",
+    "uptimeWeek": "67.00%",
+    "uptimeMonth": "92.41%",
+    "uptimeYear": "99.23%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
@@ -63,7 +65,8 @@
     "timeYear": 0,
     "dailyMinutesDown": {
       "2026-08-28": 539,
-      "2026-11-28": 348,
+      "2026-11-29": 297,
+      "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 149
     }
